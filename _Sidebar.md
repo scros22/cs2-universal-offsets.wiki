@@ -4,6 +4,7 @@
 - [[Getting Started|Getting-Started]]
 - [[Output Layout|Output-Layout]]
 - [[Website]]
+- [[Status and Self-Healing|Status-and-Self-Healing]]
 - [[API]]
 - [[Discord Bot|Discord-Bot]]
 
